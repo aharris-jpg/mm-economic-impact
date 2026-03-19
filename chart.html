@@ -1,33 +1,108 @@
-<!-- ===================== March Madness Host City Economic Impact Index 2026 — Full Dataset ===================== -->
 <section class="an-march-impact-raw" role="region" aria-labelledby="an-march-impact-title"
 style="max-width:1100px;margin:18px auto;font:14px/1.35 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
 color:#172033;background:#ffffff;border:1px solid #E6E8EE;border-radius:14px;
 box-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 22px rgba(23,32,51,.10);">
 
 <style>
-.an-march-impact-raw{--muted:#667085;--border:#E6E8EE;--ink:#172033;--blue:#19376D;--orange:#F28C28;--bg-alt:rgba(25,55,109,.03);--hover:rgba(242,140,40,.08);--highlight:rgba(242,140,40,.14);}
-.an-march-impact-raw .head{padding:14px 16px;border-bottom:1px solid var(--border);background:linear-gradient(120deg,#19376D,#F28C28);border-radius:14px 14px 0 0;color:#fff;}
-.an-march-impact-raw .title{margin:0 0 4px;font-size:18px;font-weight:900;}
-.an-march-impact-raw .sub{margin:0;font-size:12px;opacity:.96;}
+.an-march-impact-raw{
+  --muted:#667085;
+  --border:#E6E8EE;
+  --ink:#172033;
+  --blue:#19376D;
+  --orange:#F28C28;
+  --bg-alt:rgba(25,55,109,.03);
+  --hover:rgba(242,140,40,.08);
+  --highlight:rgba(242,140,40,.14);
+}
+
+.an-march-impact-raw .head{
+  padding:14px 16px;
+  border-bottom:1px solid var(--border);
+  background:linear-gradient(120deg,#19376D,#F28C28);
+  border-radius:14px 14px 0 0;
+  color:#fff;
+}
+
+.an-march-impact-raw .title{
+  margin:0 0 4px;
+  font-size:18px;
+  font-weight:900;
+}
+
+.an-march-impact-raw .sub{
+  margin:0;
+  font-size:12px;
+  opacity:.95;
+}
+
 .an-march-impact-raw .wrap{padding:12px;}
-.an-march-impact-raw .scroller{overflow:auto;max-height:72vh;border:1px solid var(--border);border-radius:12px;}
-.an-march-impact-raw table{width:100%;border-collapse:separate;border-spacing:0;min-width:1200px;}
-.an-march-impact-raw th{position:sticky;top:0;background:#FBFCFE;border-bottom:1px solid var(--border);padding:10px;font-size:12px;text-align:left;font-weight:800;}
-.an-march-impact-raw td{padding:9px 10px;border-bottom:1px solid var(--border);font-size:13px;}
+
+.an-march-impact-raw .scroller{
+  overflow:auto;
+  max-height:72vh;
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+
+.an-march-impact-raw table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  min-width:1050px;
+}
+
+.an-march-impact-raw th{
+  position:sticky;
+  top:0;
+  background:#FBFCFE;
+  border-bottom:1px solid var(--border);
+  padding:10px;
+  font-size:12px;
+  text-align:left;
+  font-weight:800;
+}
+
+.an-march-impact-raw td{
+  padding:9px 10px;
+  border-bottom:1px solid var(--border);
+  font-size:13px;
+}
+
 .an-march-impact-raw tr:nth-child(even){background:var(--bg-alt);}
 .an-march-impact-raw tr.top5{background:var(--highlight);box-shadow:inset 4px 0 0 var(--orange);}
 .an-march-impact-raw tr:hover{background:var(--hover);}
+
 .rank{font-weight:900;}
 .city{font-weight:800;}
 .money{font-weight:700;}
 .score{font-weight:900;}
-.footer{display:flex;justify-content:space-between;margin-top:10px;}
-.footer-note{font-size:11px;color:var(--muted);}
+
+.footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:10px;
+}
+
+.footer-note{
+  font-size:11px;
+  color:var(--muted);
+}
+
+.footer img{
+  height:22px;
+  width:auto;
+  opacity:.9;
+}
 </style>
 
 <div class="head">
-  <h3 class="title" id="an-march-impact-title">March Madness Host City Economic Impact Index 2026 — Full Dataset</h3>
-  <p class="sub">Action Network ranked all 2026 NCAA Men’s Basketball Tournament host cities by projected visitor spending and economic impact relative to each local economy.</p>
+  <h3 class="title" id="an-march-impact-title">
+    March Madness Host City Economic Impact Index 2026 — Full Dataset
+  </h3>
+  <p class="sub">
+    Action Network ranked all 2026 NCAA Men’s Basketball Tournament host cities by projected visitor spending and economic impact relative to each local economy.
+  </p>
 </div>
 
 <div class="wrap">
@@ -43,48 +118,49 @@ box-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 22px rgba(23,32,51,.10);">
           <th>Total Visitor Spend</th>
           <th>Visitors</th>
           <th>Spend per Game</th>
-          <th>Local Economy (GDP)</th>
           <th>% of Local Economy</th>
           <th>Impact Score (0–100)</th>
         </tr>
       </thead>
       <tbody>
 
-<tr class="top5"><td class="rank">1</td><td class="city">Indianapolis</td><td>IN</td><td>Final Four</td><td>Lucas Oil Stadium</td><td class="money">$82.2M</td><td>157,500</td><td class="money">$27.4M</td><td class="money">$135.6B</td><td>6.1%</td><td class="score">70.14</td></tr>
+<tr class="top5"><td class="rank">1</td><td class="city">Indianapolis</td><td>IN</td><td>Final Four</td><td>Lucas Oil Stadium</td><td class="money">$82.2M</td><td>157,500</td><td class="money">$27.4M</td><td>6.1%</td><td class="score">70.14</td></tr>
 
-<tr class="top5"><td class="rank">2</td><td class="city">St. Louis</td><td>MO</td><td>First & Second Round</td><td>Enterprise Center</td><td class="money">$51.7M</td><td>99,000</td><td class="money">$8.6M</td><td class="money">$40.4B</td><td>12.8%</td><td class="score">69.60</td></tr>
+<tr class="top5"><td class="rank">2</td><td class="city">St. Louis</td><td>MO</td><td>First & Second Round</td><td>Enterprise Center</td><td class="money">$51.7M</td><td>99,000</td><td class="money">$8.6M</td><td>12.8%</td><td class="score">69.60</td></tr>
 
-<tr class="top5"><td class="rank">3</td><td class="city">Buffalo</td><td>NY</td><td>First & Second Round</td><td>KeyBank Center</td><td class="money">$45.1M</td><td>86,400</td><td class="money">$7.5M</td><td class="money">$81.1B</td><td>5.6%</td><td class="score">41.85</td></tr>
+<tr class="top5"><td class="rank">3</td><td class="city">Buffalo</td><td>NY</td><td>First & Second Round</td><td>KeyBank Center</td><td class="money">$45.1M</td><td>86,400</td><td class="money">$7.5M</td><td>5.6%</td><td class="score">41.85</td></tr>
 
-<tr class="top5"><td class="rank">4</td><td class="city">Oklahoma City</td><td>OK</td><td>First & Second Round</td><td>Paycom Center</td><td class="money">$42.8M</td><td>81,914</td><td class="money">$7.1M</td><td class="money">$73.7B</td><td>5.8%</td><td class="score">40.93</td></tr>
+<tr class="top5"><td class="rank">4</td><td class="city">Oklahoma City</td><td>OK</td><td>First & Second Round</td><td>Paycom Center</td><td class="money">$42.8M</td><td>81,914</td><td class="money">$7.1M</td><td>5.8%</td><td class="score">40.93</td></tr>
 
-<tr class="top5"><td class="rank">5</td><td class="city">Portland</td><td>OR</td><td>First & Second Round</td><td>Moda Center</td><td class="money">$45.6M</td><td>87,269</td><td class="money">$7.6M</td><td class="money">$90.6B</td><td>5.0%</td><td class="score">40.48</td></tr>
+<tr class="top5"><td class="rank">5</td><td class="city">Portland</td><td>OR</td><td>First & Second Round</td><td>Moda Center</td><td class="money">$45.6M</td><td>87,269</td><td class="money">$7.6M</td><td>5.0%</td><td class="score">40.48</td></tr>
 
-<tr><td class="rank">6</td><td class="city">Greenville</td><td>SC</td><td>First & Second Round</td><td>Bon Secours Wellness Arena</td><td class="money">$35.2M</td><td>67,500</td><td class="money">$5.9M</td><td class="money">$48.7B</td><td>7.2%</td><td class="score">40.07</td></tr>
+<tr><td class="rank">6</td><td class="city">Greenville</td><td>SC</td><td>First & Second Round</td><td>Bon Secours Wellness Arena</td><td class="money">$35.2M</td><td>67,500</td><td class="money">$5.9M</td><td>7.2%</td><td class="score">40.07</td></tr>
 
-<tr><td class="rank">7</td><td class="city">Philadelphia</td><td>PA</td><td>First & Second Round</td><td>Wells Fargo Center</td><td class="money">$49.3M</td><td>94,500</td><td class="money">$8.2M</td><td class="money">$135.0B</td><td>3.7%</td><td class="score">38.83</td></tr>
+<tr><td class="rank">7</td><td class="city">Philadelphia</td><td>PA</td><td>First & Second Round</td><td>Wells Fargo Center</td><td class="money">$49.3M</td><td>94,500</td><td class="money">$8.2M</td><td>3.7%</td><td class="score">38.83</td></tr>
 
-<tr><td class="rank">8</td><td class="city">Tampa</td><td>FL</td><td>First & Second Round</td><td>Benchmark International Arena</td><td class="money">$48.2M</td><td>92,250</td><td class="money">$8.0M</td><td class="money">$152.0B</td><td>3.2%</td><td class="score">36.43</td></tr>
+<tr><td class="rank">8</td><td class="city">Tampa</td><td>FL</td><td>First & Second Round</td><td>Benchmark International Arena</td><td class="money">$48.2M</td><td>92,250</td><td class="money">$8.0M</td><td>3.2%</td><td class="score">36.43</td></tr>
 
-<tr><td class="rank">9</td><td class="city">San Diego</td><td>CA</td><td>First & Second Round</td><td>Viejas Arena</td><td class="money">$29.2M</td><td>55,863</td><td class="money">$4.9M</td><td class="money">$331.9B</td><td>0.9%</td><td class="score">15.49</td></tr>
+<tr><td class="rank">9</td><td class="city">San Diego</td><td>CA</td><td>First & Second Round</td><td>Viejas Arena</td><td class="money">$29.2M</td><td>55,863</td><td class="money">$4.9M</td><td>0.9%</td><td class="score">15.49</td></tr>
 
-<tr><td class="rank">10</td><td class="city">Washington</td><td>DC</td><td>Regional</td><td>Capital One Arena</td><td class="money">$23.9M</td><td>45,801</td><td class="money">$8.0M</td><td class="money">$184.3B</td><td>1.3%</td><td class="score">13.04</td></tr>
+<tr><td class="rank">10</td><td class="city">Washington</td><td>DC</td><td>Regional</td><td>Capital One Arena</td><td class="money">$23.9M</td><td>45,801</td><td class="money">$8.0M</td><td>1.3%</td><td class="score">13.04</td></tr>
 
-<tr><td class="rank">11</td><td class="city">Chicago</td><td>IL</td><td>Regional</td><td>United Center</td><td class="money">$24.6M</td><td>47,063</td><td class="money">$8.2M</td><td class="money">$546.4B</td><td>0.4%</td><td class="score">10.82</td></tr>
+<tr><td class="rank">11</td><td class="city">Chicago</td><td>IL</td><td>Regional</td><td>United Center</td><td class="money">$24.6M</td><td>47,063</td><td class="money">$8.2M</td><td>0.4%</td><td class="score">10.82</td></tr>
 
-<tr><td class="rank">12</td><td class="city">Houston</td><td>TX</td><td>Regional</td><td>Toyota Center</td><td class="money">$21.2M</td><td>40,624</td><td class="money">$7.1M</td><td class="money">$592.8B</td><td>0.4%</td><td class="score">8.11</td></tr>
+<tr><td class="rank">12</td><td class="city">Houston</td><td>TX</td><td>Regional</td><td>Toyota Center</td><td class="money">$21.2M</td><td>40,624</td><td class="money">$7.1M</td><td>0.4%</td><td class="score">8.11</td></tr>
 
-<tr><td class="rank">13</td><td class="city">San Jose</td><td>CA</td><td>Regional</td><td>SAP Center</td><td class="money">$21.8M</td><td>41,722</td><td class="money">$7.3M</td><td class="money">$438.5B</td><td>0.5%</td><td class="score">8.97</td></tr>
+<tr><td class="rank">13</td><td class="city">San Jose</td><td>CA</td><td>Regional</td><td>SAP Center</td><td class="money">$21.8M</td><td>41,722</td><td class="money">$7.3M</td><td>0.5%</td><td class="score">8.97</td></tr>
 
-<tr><td class="rank">14</td><td class="city">Dayton</td><td>OH</td><td>First Four</td><td>UD Arena</td><td class="money">$10.5M</td><td>20,153</td><td class="money">$5.3M</td><td class="money">$40.1B</td><td>2.6%</td><td class="score">7.64</td></tr>
+<tr><td class="rank">14</td><td class="city">Dayton</td><td>OH</td><td>First Four</td><td>UD Arena</td><td class="money">$10.5M</td><td>20,153</td><td class="money">$5.3M</td><td>2.6%</td><td class="score">7.64</td></tr>
 
       </tbody>
     </table>
   </div>
 
   <div class="footer">
-    <div class="footer-note">Top 5 cities highlighted. All figures in USD. GDP shown in billions.</div>
-    <img src="https://i.postimg.cc/ZnFNRx8n/download.png" alt="Action Network logo">
+    <div class="footer-note">
+      Top 5 cities highlighted. All figures in USD.
+    </div>
+    <img src="https://i.postimg.cc/ZnFNRx8n/download.png" alt="Action Network">
   </div>
 </div>
 </section>
